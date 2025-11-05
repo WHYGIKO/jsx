@@ -1,0 +1,8 @@
+$Roboto:('Bold', 700),('Light', 300),('Medium', 500),('Regular', 400);
+@each $name, $weight in $Roboto {
+	@font-face {
+		font-family: 'Roboto';
+		src: url('/src/assets/fonts/Roboto-#{$name}.ttf');
+		font-weight: $weight;
+	}
+}
